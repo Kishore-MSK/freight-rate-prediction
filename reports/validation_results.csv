@@ -1,0 +1,91 @@
+split,model,MAE,RMSE,MedAPE%,MAE_typical,typical_share%
+test to 2025-05-31,median rate-per-mile,191.059,568.132,6.636,149.259,95.561
+test to 2025-05-31,boosted trees,107.462,539.066,2.151,64.233,98.685
+test to 2025-05-31,boosted trees + quote_signal,371.142,701.154,14.451,281.792,74.332
+test to 2025-05-31,robust linear,163.235,551.374,5.197,120.298,98.685
+test to 2025-05-31,robust linear + recent level,157.932,550.034,4.957,114.936,98.685
+test to 2025-05-31,robust linear + time trend,215.741,569.993,7.768,173.473,98.685
+test to 2025-05-31,robust linear + recent level + boost,162.638,550.321,5.169,119.724,98.685
+test to 2025-05-31,robust linear + quarter-end + recent level,88.357,540.163,1.603,44.745,98.685
+test to 2025-05-31,robust linear + trend + quarter-end,92.008,541.468,1.734,48.451,98.685
+test to 2025-05-31,robust linear + trend + quarter-end + boost,86.283,540.193,1.513,42.68,98.685
+test to 2025-06-30,median rate-per-mile,206.184,654.18,7.046,154.044,94.482
+test to 2025-06-30,boosted trees,114.058,636.296,2.045,60.384,98.711
+test to 2025-06-30,boosted trees + quote_signal,106.826,630.301,1.297,53.399,98.711
+test to 2025-06-30,robust linear,113.925,634.942,1.981,60.281,98.711
+test to 2025-06-30,robust linear + recent level,111.658,634.071,1.922,57.987,98.711
+test to 2025-06-30,robust linear + time trend,100.857,630.206,1.609,47.113,98.711
+test to 2025-06-30,robust linear + recent level + boost,109.318,634.897,1.822,55.599,98.711
+test to 2025-06-30,robust linear + quarter-end + recent level,99.664,629.742,1.582,45.969,98.711
+test to 2025-06-30,robust linear + trend + quarter-end,100.876,630.248,1.614,47.186,98.711
+test to 2025-06-30,robust linear + trend + quarter-end + boost,94.823,630.138,1.395,41.027,98.711
+test to 2025-07-31,median rate-per-mile,210.256,688.417,6.704,153.826,95.142
+test to 2025-07-31,boosted trees,120.089,670.184,2.176,61.95,98.68
+test to 2025-07-31,boosted trees + quote_signal,121.029,667.016,1.564,63.243,98.68
+test to 2025-07-31,robust linear,121.199,669.964,2.152,63.095,98.68
+test to 2025-07-31,robust linear + recent level,126.105,671.405,2.376,68.045,98.68
+test to 2025-07-31,robust linear + time trend,115.152,664.048,2.047,57.16,98.68
+test to 2025-07-31,robust linear + recent level + boost,117.638,669.711,2.038,59.472,98.68
+test to 2025-07-31,robust linear + quarter-end + recent level,110.001,665.462,1.831,51.874,98.68
+test to 2025-07-31,robust linear + trend + quarter-end,106.306,664.285,1.676,48.155,98.68
+test to 2025-07-31,robust linear + trend + quarter-end + boost,101.012,664.127,1.507,42.756,98.68
+test to 2025-08-31,median rate-per-mile,222.731,662.875,6.699,173.007,96.929
+test to 2025-08-31,boosted trees,108.484,625.416,2.231,56.57,98.625
+test to 2025-08-31,boosted trees + quote_signal,139.694,631.706,2.345,87.777,97.622
+test to 2025-08-31,robust linear,107.864,625.69,2.153,55.879,98.625
+test to 2025-08-31,robust linear + recent level,104.345,624.682,1.99,52.316,98.625
+test to 2025-08-31,robust linear + time trend,237.535,650.724,8.505,187.559,98.625
+test to 2025-08-31,robust linear + recent level + boost,104.741,624.991,2.075,52.723,98.625
+test to 2025-08-31,robust linear + quarter-end + recent level,114.028,627.413,2.467,62.12,98.625
+test to 2025-08-31,robust linear + trend + quarter-end,92.605,621.104,1.471,40.44,98.625
+test to 2025-08-31,robust linear + trend + quarter-end + boost,86.265,620.278,1.247,34.018,98.625
+test to 2025-09-30,median rate-per-mile,235.209,663.046,7.079,187.357,97.094
+test to 2025-09-30,boosted trees,156.453,633.756,4.278,106.598,98.6
+test to 2025-09-30,boosted trees + quote_signal,131.196,622.432,2.366,80.952,98.059
+test to 2025-09-30,robust linear,155.897,634.348,4.195,106.009,98.6
+test to 2025-09-30,robust linear + recent level,135.545,627.935,3.151,85.382,98.6
+test to 2025-09-30,robust linear + time trend,101.826,616.497,1.781,51.23,98.6
+test to 2025-09-30,robust linear + recent level + boost,155.417,633.528,4.194,105.552,98.6
+test to 2025-09-30,robust linear + quarter-end + recent level,118.339,621.975,2.696,67.962,98.6
+test to 2025-09-30,robust linear + trend + quarter-end,92.993,613.219,1.539,42.307,98.6
+test to 2025-09-30,robust linear + trend + quarter-end + boost,86.635,612.1,1.286,35.889,98.6
+test to 2025-10-31,median rate-per-mile,229.097,670.66,6.801,176.313,96.461
+test to 2025-10-31,boosted trees,176.676,654.205,4.989,121.724,98.488
+test to 2025-10-31,boosted trees + quote_signal,133.287,641.118,2.84,77.791,98.488
+test to 2025-10-31,robust linear,171.797,652.912,4.828,116.769,98.488
+test to 2025-10-31,robust linear + recent level,144.696,644.814,3.579,89.279,98.488
+test to 2025-10-31,robust linear + time trend,113.862,636.068,2.052,58.008,98.488
+test to 2025-10-31,robust linear + recent level + boost,172.38,651.794,4.899,117.402,98.488
+test to 2025-10-31,robust linear + quarter-end + recent level,119.717,637.461,2.497,63.955,98.488
+test to 2025-10-31,robust linear + trend + quarter-end,101.736,631.755,1.682,45.735,98.488
+test to 2025-10-31,robust linear + trend + quarter-end + boost,95.928,630.418,1.496,39.866,98.488
+unseen cities 1,median rate-per-mile,238.147,703.488,6.556,183.122,96.304
+unseen cities 1,boosted trees,182.018,685.353,4.905,124.38,98.45
+unseen cities 1,boosted trees + quote_signal,141.861,672.321,2.927,83.778,98.45
+unseen cities 1,robust linear,183.948,686.255,5.025,126.329,98.45
+unseen cities 1,robust linear + recent level,156.01,677.854,3.809,97.961,98.45
+unseen cities 1,robust linear + time trend,121.562,668.214,2.227,62.994,98.45
+unseen cities 1,robust linear + recent level + boost,179.215,682.877,4.892,121.593,98.45
+unseen cities 1,robust linear + quarter-end + recent level,127.775,670.083,2.683,69.32,98.45
+unseen cities 1,robust linear + trend + quarter-end,105.457,663.592,1.639,46.674,98.45
+unseen cities 1,robust linear + trend + quarter-end + boost,100.194,661.27,1.502,41.389,98.45
+unseen cities 2,median rate-per-mile,234.428,575.547,6.585,184.741,96.842
+unseen cities 2,boosted trees,159.799,531.815,4.494,109.294,98.235
+unseen cities 2,boosted trees + quote_signal,123.441,520.302,2.6,72.305,98.235
+unseen cities 2,robust linear,166.349,533.418,4.765,116.098,98.235
+unseen cities 2,robust linear + recent level,139.52,525.462,3.539,88.64,98.235
+unseen cities 2,robust linear + time trend,108.635,517.299,2.039,56.994,98.235
+unseen cities 2,robust linear + recent level + boost,166.025,532.097,4.771,115.847,98.235
+unseen cities 2,robust linear + quarter-end + recent level,115.559,517.598,2.581,64.166,98.235
+unseen cities 2,robust linear + trend + quarter-end,98.378,513.048,1.665,46.487,98.235
+unseen cities 2,robust linear + trend + quarter-end + boost,94.052,511.593,1.535,42.136,98.235
+unseen cities 3,median rate-per-mile,262.286,722.211,8.112,205.411,95.856
+unseen cities 3,boosted trees,186.601,696.655,4.902,126.341,98.361
+unseen cities 3,boosted trees + quote_signal,140.512,682.198,2.724,79.654,98.361
+unseen cities 3,robust linear,187.88,697.467,5.018,127.619,98.361
+unseen cities 3,robust linear + recent level,159.112,688.354,3.774,98.431,98.361
+unseen cities 3,robust linear + time trend,125.523,678.342,2.197,64.361,98.361
+unseen cities 3,robust linear + recent level + boost,189.333,696.259,5.082,129.143,98.361
+unseen cities 3,robust linear + quarter-end + recent level,131.219,681.625,2.583,69.995,98.361
+unseen cities 3,robust linear + trend + quarter-end,110.102,674.93,1.702,48.587,98.361
+unseen cities 3,robust linear + trend + quarter-end + boost,105.295,672.871,1.538,43.758,98.361
